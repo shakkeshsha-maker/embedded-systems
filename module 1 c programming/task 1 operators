@@ -1,0 +1,213 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+
+int main()
+{
+    //1
+   //Arithmatic operator
+ /* int a=4;
+   int b=6;
+   printf("%d\n",a+b);
+   printf("%d\n",a-b);
+   printf("%d\n",a*b);
+   printf("%d\n",a/b);
+     printf("%d\n",a%b);
+     
+     //2
+     //unary operators 
+    
+    printf("%d\n",++a);
+  printf("%d\n",a++);
+    printf("%d\n",a);
+    
+    //3
+    printf("%d\n",--a);
+  printf("%d\n",a--);
+    printf("%d\n",a);
+    
+    //4 speed
+    int d;
+    int t;
+    
+    printf("d=");
+    
+    scanf("%d",&d);
+    printf("t=");
+    scanf("%d",&t);
+    int speed=d/t;
+    printf("distance %d time %d speed %d",d,t,speed);
+    
+    
+    //5 remaider of number
+     //printf("%d",a%b);
+     
+    //Asignment operator
+     
+     /*printf("%d\n",a);
+     a+=5;
+     printf("%d\n",a);
+     a-=6;
+    printf("%d\n",a);
+     a*=5;
+    printf("%d\n",a);
+    a/=4;
+    printf("%d\n",a);
+    a%=6;
+     printf("%d\n",a);
+     
+     
+     //Relational operator
+     
+     printf("%d\n",a==b);
+     printf("%d\n",a>b);
+     printf("%d\n",a<b);
+     printf("%d\n",a<=b);
+     printf("%d\n",a>=b);
+     printf("%d\n",a!=b);
+     
+     
+     //bitwise operator
+    printf("%d\n",a&b);
+    printf("%d\n",a|b);
+    printf("%d\n",~b);
+    printf("%d\n",a^b);
+    printf("%d\n",a<<b);
+    printf("%d\n",a>>b);
+    
+    //logical operators
+   
+         printf("%d\n",a==b && a>b);
+              printf("%d\n",a==b || a>b);
+    //special operators
+    
+         printf("%zu\n",sizeof(a));
+         
+    
+    
+    
+    //conditional operators
+    
+    int y=5;
+    int t=6;
+    int z=(y<t)?y:t;
+    printf("%d\n",z);*/
+    
+    
+    
+    
+    
+    /*int a,b,c;
+    printf("enter three values");
+   scanf("%d%d%d",&a,&b,&c);
+    int d=a+b+c;
+    printf("sum %d\n",d);
+  
+    float e=d/3.0;
+    printf("average %.2f",e);*/
+    //7
+    /*int l;
+    int b;
+   
+    printf("enter the length");
+    scanf("%d%d",&l,&b);
+     int a=l*b;
+    printf("area of rectangle = %d",a);*/
+    
+    
+    /*int a;
+ 
+   
+    printf("enter the length");
+    scanf("%d",&a);
+     int b=a*a;
+    printf("area of square= %d",b);*/
+    
+    
+    /*int r;
+    printf("radius");
+    scanf("%d",&r);
+    
+    int a=3.14*r*r;
+    
+    printf("area of circle = %d",a);*/
+    
+    
+    //8
+    
+    /*int celcius ;
+    printf ("celcius");
+    scanf("%d",&celcius);
+    
+    float fahrenheit=1.8*celcius+32;
+    printf("%f",fahrenheit);*/
+    
+    
+    
+    //9 simple interest
+    
+    /*int p,r,t;
+    printf("enter values ofp r t");
+    scanf("%d %d%d",&p,&r,&t);
+    int si=p*r*t/100;
+    
+    printf("%d",si);*/
+    
+    //10
+    
+    /*int a,s,d,f,g;
+    printf("enter marks");
+    scanf("%d%d%d%d%d",&a,&s,&d,&f,&g);
+    int total=a+s+d+f+g;
+    printf ("total =%d",total);
+    float percentage = (total/5.0);
+    printf("percentage = %f",percentage);*/
+    
+    
+    
+    
+    
+    //13 comma operators
+    
+   
+    
+    /*int c,d,e,f,s,j;
+    e=(c=20,c*c);
+      f=(d=40,d*d);
+       s=(c=20,c*c*c);
+      j=(d=40,d*d*d);
+    
+    
+    printf("square \n%d\n%d\n",e,f);
+     printf("cube \n%d\n%d",s,j);*/
+    
+    
+   //12
+   /*int a=456;
+    int b=a%100;
+    printf("%d",b);*/
+    
+    //14
+    
+  /*  int a=12;
+    float b=12.3;
+    printf("%zu\n",sizeof(a));
+    
+    printf("%zu",sizeof(b));*/
+    
+    
+    //15
+    
+    int a,b;
+    scanf("%d%d",&a,&b);
+    int c=(a<b)?a:b;
+    printf("%d",c);
+    
+    
+}
