@@ -1,0 +1,451 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+
+/*int main()
+{
+   int choice;
+   printf("features:\n1.credit\n 2.debit\n 3.statement\n 4.balance\n");
+   printf("enter your choice:");
+   scanf("%d",&choice);
+   switch(choice){
+       case 1:
+       printf("your amount is credited successfully");
+       break;
+       
+       case 2:
+       printf("your amount is debited successfully");
+       break;
+       
+       case 3:
+       printf("your statements is fetched successfully");
+       break;
+       
+       case 4:
+       printf("your balance is verified successfully");
+       break;
+       
+       default:
+       printf("options unavailable");
+   }
+
+    return 0;
+}*/
+
+int main(){
+    
+    //for loop increment
+    /*for(int i=0;i<100;i++){
+        printf("%d\n",i);
+    }*/
+    
+      //for loop decrement
+    /*for(int i=50;i>1;i--){
+        printf("%d\n",i);
+    }*/
+    
+      //for loop infinity
+   /* for(;;){
+        printf("fan on");
+    }*/
+    
+    
+    //nested for loop
+    /*for(int i=0;i<5;i++){
+        for(int j=0;j<5;j++){
+            printf("%d %d",i,j);
+        printf("\n");
+        }*/
+        //factorial
+        
+        /*int n;
+        printf("enter the value ");
+        scanf("%d",&n);
+        int fact=1;
+        
+        for(int i=1;i<=n;i++){
+            fact*=i;
+        }
+        printf("%d",fact);*/
+        
+        
+        
+      //patterns  
+      //1
+       /* int n;
+        printf("enter the value ");
+        scanf("%d",&n);
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=n;j++){
+                printf("*");
+            }
+            printf("\n")
+        }*/
+        //2
+        /* int n;
+        printf("enter the value ");
+        scanf("%d",&n);
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=n;j++){
+                printf("%d",j);
+            }
+            printf("\n");
+        }*/
+        
+        //3
+        
+         /*int n;
+        printf("enter the value ");
+        scanf("%d",&n);
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=i;j++){
+                printf("*");
+            }
+            printf("\n");
+        }
+         int n;
+        printf("enter the value ");
+        scanf("%d",&n);
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=i;j++){
+                printf("%d",i);
+            }
+            printf("\n");
+        }*/
+        
+         /*int n;
+        printf("enter the value ");
+        scanf("%d",&n);
+        for(int i=n;i>=1;i--){
+            for(int j=1;j<=i;j++){
+                printf("*");
+            }
+            printf("\n");
+        }*/
+        
+         /*int n;
+        printf("enter the value ");
+        scanf("%d",&n);
+        int p=50;
+        for(int i=1;i<=n;i++){
+            for(int j=1;j<=i;j++){
+                printf("%d ",p);
+                p+=5;
+            }
+            printf("\n");
+        }*/
+        
+        //while loop
+        //increment
+        /*int i=1;
+        while(i<10){
+            printf("%d",i);
+            i++;
+        }
+        
+        int bat;
+        printf("\n\nenter the battery percentage:");
+        scanf("%d",&bat);
+        
+        while(bat<=100){
+            printf("your battery percentage is:%d\n",bat);
+            bat+=10;
+        }
+        printf("\nfull energy");*/
+        
+        
+        //decrement
+        
+         /* int i=10;
+        while(i>5){
+            printf("%d",i);
+            i--;
+        }
+        
+        int temp;
+        printf("\n\nenter theroom temp:");
+        scanf("%d",&temp);
+        
+        while(temp>=10){
+            printf("your room temp is:%d\n",temp);
+         temp-=5;
+        }
+        printf("\nroom is cool");*/
+        
+   
+       /* while(1){
+            printf("hi shakkesh\n");
+        }*/
+        
+       //palindrome
+       /*int n;
+       printf("enter a number");
+       scanf("%d",&n);
+       
+       int rem,orginal,rev=0;
+       
+       orginal=n;
+       
+       while(n!=0){
+           rem=n%10;
+           rev=rev*10+rem;
+           n/=10;
+       }
+       if(orginal==rev){
+           printf("palindrome");
+       }
+    else{
+        printf("not palindrome");
+    }
+        
+        printf("%d",1/10);*/
+        
+        
+        //do while loop
+        //*int i=0;
+        /*do{
+            printf("%d",i);
+            i++;
+        }while(i<1);*/
+        
+        //break
+        /*for (int i=1;i<=5;i++)
+        {
+            if (i==4)
+            break;
+            printf("%d\n",i);
+           
+        }
+        //continue
+        for (int i=1;i<=5;i++)
+        {
+            if (i==4)
+            continue;
+            printf("%d",i);
+           
+        }*/
+        
+       
+        //1.vote
+       /* int age;
+        printf("enter the age=");
+        scanf("%d",&age);
+        
+        if(age>=18){
+            printf("eligible to vote");
+        }
+        else{
+            printf("not eligible");
+        }*/
+        
+        //2.positive or negative number
+        
+       /* int num;
+        printf("enter the num=");
+        scanf("%d",&num);
+        
+        if(num>=0){
+            printf("num is positive");
+        }
+        else{
+            printf("num is negative");
+        }*/
+        
+        //3.pass or fail 
+        
+        /*int marks;
+        printf("enter the marks");
+        scanf("%d",&marks);
+        
+        if(marks>=75 && marks <=100){
+            printf("pass");
+        }
+        else if (marks<=74 && marks >=0){
+            printf("fail");
+        }
+        else{
+            printf("error");
+        }*/
+        
+        
+        //4.atm
+       /*int amount;
+        printf("enter the amount");
+        scanf("%d",&amount);
+        int bal=3000;
+        printf("balance is %d\n",bal);
+        
+        if(amount<=bal){
+            printf("you can withdraw");
+            
+        }
+        else{
+            printf("you can't withdraw");
+        }*/
+        
+        //5.shopping discount
+        
+        /*int cost;
+        printf ("enter discount");
+        scanf("%d",&cost);
+        
+        if(cost >=1000){
+            printf("eligible for discount");
+        }
+        else{
+            printf("not eligible for discount");
+        }*/
+        
+        //6.license
+       /* int age;
+        printf("enter the age=");
+        scanf("%d",&age);
+        
+        if(age>=18){
+            printf("eligible to get license");
+        }
+        else{
+            printf("not eligible");
+        }*/
+        
+        
+        //7.odd or even
+        /*int num;
+        printf("enter the number=");
+        scanf("%d",&num);
+        if(num%2==0){
+            printf("even");
+        }
+        else{
+            printf("odd");
+        }*/
+        
+        //number swap
+        
+       int a=5,b=10;
+       printf("%d %d",a,b);
+       a=a+b;
+       b=a-b;
+       a=a-b;
+       printf("%d %d",a,b);
+       
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+    }
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
