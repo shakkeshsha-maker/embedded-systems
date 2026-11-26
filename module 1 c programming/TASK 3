@@ -1,0 +1,174 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+#include <string.h>
+
+int main()
+{
+   /* char name[10];
+    char name1[10];
+    printf("enter the string");
+    fgets(name,sizeof(name),stdin);
+    fgets(name1,sizeof(name1),stdin);
+    printf("%s %s",name,name1);*/
+    
+    //prime number
+    
+    /*int a;
+    printf("enter the number");
+    scanf("%d",&a);
+    int sum=0;
+    for (int i=1;i<=a;i++){
+        if (a%i==0){
+            
+            printf("\nprime number");
+        }else{
+            printf("not prime number");
+        }
+    }*/
+    // greater number
+    /*int a,b,c;
+    printf("enter three numbers");
+    scanf("%d %d %d",&a,&b,&c);
+    
+    if(a>b && a>c){
+        printf("a is greater=%d",a);
+    }
+    else if(b>a&&b>c){
+        printf("b is greater=%d",b);
+    }
+    else{
+        printf("c is greater=%d",c);
+    }*/
+    //patterns
+    /*int a;
+   printf("enter a=");
+   scanf("%d",&a);
+   
+   for (int i=0;i<=a;i++){
+        for (int j=0;j<=a;j++)
+        
+        printf("*");
+        printf("\n");
+   }*/
+   // leap year
+   /*int year;
+   printf("enter year=");
+   scanf("%d",&year);
+   
+   
+   if(year%400==0){
+       printf("%d is leap year",year);
+   }
+   else if(year%100==0){
+       printf("%d is  not leap year",year);
+   }
+    else if(year%4==0){
+       printf("%d is   leap year",year);
+    }
+     else {
+       printf("%d is  not leap year",year);
+     }*/
+     
+     
+     //vowels
+     /*char letter;
+     printf("enter lettr=");
+     scanf("%c",&letter);
+     
+     if(letter=='a'||letter=='e'||
+        letter=='i'||letter=='o'||
+        letter=='u')
+        {
+            printf("%c is vowel");
+        }
+        else{
+            printf("%c is consonant");
+            
+        }*/
+        
+        //calculator
+        /*int a,b;
+        printf("enter the value a=\n","enter the value b=");
+        scanf("%d %d",&a,&b);
+        int choice;
+        printf("1.add\n2.sub\n3.multiple\n4.divide");
+        scanf("%d",&choice);
+        switch(choice){
+            case 1:
+            printf("%d",a+b);
+            break;
+            
+            case 2:
+            printf("%d",a-b);
+            break;
+            
+            case 3:
+            printf("%d",a*b);
+            break;
+            
+            case 4:
+            printf("%d",a/b);
+            break;
+             default:
+             printf("error");
+            
+        }*/
+        
+     //month
+     char month;
+        printf("jan\nfeb\nmar\napr\nmay\njun\njul\naug\nsep\noct\nnov\ndec");
+        scanf("%s",&month);
+        switch(month){
+            case 1:
+            printf("%s jan");
+            break;
+            
+            case 2:
+            printf("%sfeb");
+            break;
+            
+            case 3:
+            printf("%smar");
+            break;
+            
+            case 4:
+            printf("%sapr");
+            break;
+            
+            case 5:
+            printf("%smay");
+            break;
+            case 6:
+            printf("%sjun");
+            break;
+            case 7:
+            printf("%djul");
+            break;
+            case 8:
+            printf("%daug");
+            break;
+            case 9:
+            printf("%dsep");
+            break;
+            case 10:
+            printf("%doct");
+            break;
+            case 11:
+            printf("%snov");
+            break;
+            case 12:
+            printf("%sdec");
+            break;
+             default:
+             printf("error");
+            
+        }
+    
+}
