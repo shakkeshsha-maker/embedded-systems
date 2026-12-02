@@ -1,0 +1,87 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+#include<string.h>
+#include <math.h>
+
+/*int main()*/
+//{
+    //string length
+    /*char fruit[50]="redbanana";
+    printf("length is=%d",strlen(fruit));
+    printf("\n%s",fruit);
+    
+    //string copy
+    char a[50]="apple";
+    char b[50];
+     printf("\nb =%s",strcpy(b,a));*/
+     
+     
+     //str cmp
+    /* char name[50];
+     printf("enter the string=");
+     scanf("\n%s",name);
+     printf("\nname=%s",name);
+      char name1[50];
+        printf("\nenter the string1=");
+     scanf("\n%s",name1);
+      
+      printf("\nname1=%s",name1);
+      
+     if(strcmp(name,name1)==0){
+         printf("\nequal");
+     }
+     else if(strcmp(name,name1)>0){
+         printf("\ngreater");
+     }
+     else {
+         printf("\nlower");
+     } */
+     
+     //square root
+     
+     /*int a=25,b;
+     
+     scanf("%d",&a);
+     b=sqrt(a);
+     printf("number is =%d",a);
+     printf("\nsquare root of a =%d",b);*/
+     
+     
+     //user defined function
+     
+    /*int largest(int a,int b){
+       return a>b||b>a;
+     }
+     
+     int main(){
+         int c=largest(4,3);
+         printf("largest is =%d\n",c);
+         return 0;
+     }*/
+     
+     //odd or even
+     
+   /* int oe(int a){
+        if(a%2==0){
+            printf("even");
+        }
+        else{
+            printf("odd");
+        }
+        
+        int main(){
+            oe(2);
+        }*/
+        
+    }   
+     
+     
+     
+     
