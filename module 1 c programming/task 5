@@ -1,0 +1,149 @@
+/******************************************************************************
+
+                            Online C Compiler.
+                Code, Compile, Run and Debug C program online.
+Write your code in this editor and press "Run" button to compile and execute it.
+
+*******************************************************************************/
+
+#include <stdio.h>
+#include<string.h>
+#include <ctype.h>
+
+int main()
+{
+   /*char name[50]="shakkesh";
+   char name2[50]="SHAKKESH";
+   for(int i=0;name2[i]!='\0';i++){
+       name2[i]=tolower(name2[i]);
+   }
+   
+   printf("%s",name2);
+   
+   
+   if (name2==name){
+       printf("\nsame employee");
+   }
+   else{
+       printf("\ndifferent employee");
+   }*/
+   
+   
+   
+   //maximum array element
+   
+   /*int arr[50],i;
+   printf("enter the value for array=");
+   
+   for(i=0;i<2;i++){
+       scanf("%d",&arr[i]);
+   }
+    for(i=0;i<2;i++) {
+        printf("%d",arr[i]);
+    }
+   int  largest =a[0];
+   
+   for (i=1;i<=2;i++){
+       if(largest<a[i]){
+           printf("%d is maximum",a[i]);
+       }
+       else{
+           printf("minimum")
+       }*/
+       
+       
+       
+       //final bill
+       /*void final_bill(int a,int b,int r,int final_amount){
+           printf("total amount=%d",a+b);
+           printf("\ngst=%d",r/1005);
+           printf("\nfinal_amount =%d",a+b+r);
+           
+       }
+       int main()
+       {
+           final_bill(5,1000,0.18,0);
+       }*/
+       
+       //search for an elemnt 
+       
+      
+      /*  int arr[5]={10,20,40,50,60};
+        int*ptr=&arr[2];
+        ptr=ptr+2;
+        printf("%d",*ptr);
+        return 0;
+        }*/
+        
+        //fibonacci using recursion
+        
+       /* int factorial(int n){
+            if(n==1||n==0){
+                return 1;
+            }
+            else{
+                return(n*factorial(n-1));
+            }
+        }
+        int main(){
+            int num=5;
+            printf("factorial of %d is :%d/n",num,factorial(num));
+            return 0;
+        }*/
+        
+        
+       /* int numbers(int num){
+            for(int i=1;i<=n;i++){
+               printf("%d");
+            }
+            
+        }
+        int main(){
+            int num=10;
+            printf("natural numbers are=%d",num,numbers(num));
+            return 0;
+        }*/
+        
+        //swap two numbers
+        
+        /*int a=3;
+        int b=4;
+        printf("%d%d",a,b);
+        int temp,*p,*q;
+        p=&a;
+        q=&b;
+        temp=*p;
+        *p=*q;
+        *q=temp;
+        
+        printf("%d%d",*p,temp);*/
+        
+        
+        //double pointer
+        
+        /*int a=19;
+        int *p=&a;
+        int **p=&p;
+        
+        printf("%d%d",a,p);*/
+        
+  
+}  
+   
+    
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
+   
